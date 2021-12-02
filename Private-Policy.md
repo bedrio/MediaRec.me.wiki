@@ -176,5 +176,5 @@
 <h1>Contact Us</h1>
 <p>If you have any questions about this Privacy Policy, You can contact us:</p>
 <ul>
-<li>By visiting this page on our website: <a href="https://github.com/bedr2341/MediaRec.me" rel="external nofollow noopener" target="_blank">https://github.com/bedr2341/MediaRec.me</a></li>
+<li>By visiting this page on our website: <a href="https://github.com/bedr2341/MediaRec.me/issues" rel="external nofollow noopener" target="_blank">https://github.com/bedr2341/MediaRec.me/issues</a></li>
 </ul>
