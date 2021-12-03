@@ -99,6 +99,24 @@ Now that you've done this your ready to SSH into the Lightsail instance. Be sure
 
 ![image-ssh](https://user-images.githubusercontent.com/43308680/144546743-db089e4a-e3a8-47b2-9566-91acb71af35f.png)
 
+### PGAdmin Setup
+
+#### Step 1: 
+Add a Server by right-clicking on any existing PGAdmin Server. If you not used PGAdmin before, on start up for the first time it will prompt you to make a new server connection.
+
+![image-pgadmin-1](https://user-images.githubusercontent.com/43308680/144550775-73a202c7-2a5e-406b-a1b2-919dcb18b803.png)
+
+#### Step 2:
+Copy and Paste the endpoint from the Amazon Lightsails database into the host name/address. Pick a port of your choice or leave the default port as selected then enter the username and password of the server found in the same place as the endpoint on the Lightsail's dashboard.
+
+![image-pgadmin-2](https://user-images.githubusercontent.com/43308680/144551579-ccfce94c-643f-442a-bca7-86d30f86559e.png)
+
+#### Step 3:
+Open the server once it has been connected and access the table section by opening the dropdown for Schemas->Public->Tables. RIght click on tables and select the query tool to open the editor from where you can create tables using the ones provided [here](https://github.com/bedr2341/MediaRec.me/blob/master/Database/Database-Dump.txt). Click the little play button at the top of the query editor to execute a query.
+
+![image-pgadmin-3](https://user-images.githubusercontent.com/43308680/144552233-df235639-492e-4232-a69d-bf5226c9f90e.png)
+
+
 ## Connecting the DB and Website
 
 To connect both the database and the Website we created an Application Programming Interface(API) that emulated the queries done in the database. The API makes a post request that substitutes in the user data variables to make the specified row updates.
