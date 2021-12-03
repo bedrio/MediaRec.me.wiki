@@ -86,8 +86,18 @@ Clone the files from the repository like so in the picture. Save it somewhere an
 ![image-clone-repo](https://user-images.githubusercontent.com/43308680/144538413-ce44e5a3-8209-4efc-bc9a-4cb0033540e2.png)
 
 ## Database Setup
+For this user manual we used AWS Lightsail, but it isn't limited soley to this service alone. 
+
+TO start we should make a AWS account and sign into it. From there choose the [lightsail service](https://aws.amazon.com/lightsail/) and click Databases then the create database button to get started. Choose a location for the instance and a plan to get the database running on the Amazon servers.
+
+Database creation takes just a few minutes for the status to turn to Available, and the database is ready to use. After selecting on your dashboard the database you just created you will see the connection details like the pircture below(NOTE: This is an example not our real DB details).
 
 
+![image](https://user-images.githubusercontent.com/43308680/144542241-928dfae4-29a7-43d9-8a0f-df744300b577.png)
+
+Now that you've done this your ready to SSH into the Lightsail instance. Be sure that you have the mysql package before doing this step. You can do this doing ```sudo yum install mysql```. After installing and entering in your database credentials your good to go! For our group we used both the terminal and [PGAdmin](https://www.pgadmin.org/) to add tables and test SQL queries. To use our database setup simply copy the file contents [here](https://github.com/bedr2341/MediaRec.me/blob/master/Database/Database-Dump.txt).
+
+![image-ssh](https://user-images.githubusercontent.com/43308680/144546743-db089e4a-e3a8-47b2-9566-91acb71af35f.png)
 
 ## Connecting the DB and Website
 
