@@ -101,9 +101,13 @@ Now that you've done this your ready to SSH into the Lightsail instance. Be sure
 
 ## Connecting the DB and Website
 
+To connect both the database and the Website we created an Application Programming Interface(API) that emulated the queries done in the database. The API makes a post request that substitutes in the user data variables to make the specified row updates.
+
+![image-example-statements](https://user-images.githubusercontent.com/43308680/144549568-56048bcd-d9c1-4ab1-9dac-d2f6552d4c3c.png)
+
 ## Summary
 
-
+The website is made with the intention of creating a place where users could easily make and share watchlist shows with their friends.
 
 
 
