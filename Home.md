@@ -10,6 +10,6 @@ Welcome to the MediaRec.me wiki!
     <li><a href="https://github.com/bedr2341/MediaRec.me/wiki/Phase-2-Project-Report">Midterm Project Report</a></li>
     <li><a href="https://github.com/bedr2341/MediaRec.me/wiki/User-Manual">User Manual</a></li>
     <li><a href="https://github.com/bedr2341/MediaRec.me/wiki/Private-Policy">Private Policy</a></li>
-    <li><a href="">Video Link</a></li>
+    <li><a href="">Project Implementation Video Link</a></li>
   </ol>
 </details>
