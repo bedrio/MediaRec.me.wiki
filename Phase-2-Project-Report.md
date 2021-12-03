@@ -16,7 +16,7 @@ the doing category when a spot opens. The “Watch Later” category is akin
 to a watch list of future media the user would like to do in the future.
 * Each category consists of media that the user can interact with. They can
 add, delete, move, edit a media, or click on it for more information about it.
-○ Each category will have a fixed length size to help the user manage their
+* Each category will have a fixed length size to help the user manage their
 list. The number of allowed media in each category can be tweaked by the
 user and is unique to their list.
 ### Recommendation System
