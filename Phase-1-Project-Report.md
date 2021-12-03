@@ -56,6 +56,6 @@ requirements. We will then use Node.js and Express frameworks to create the back
 application and connect it to the database. Furthermore, we will be using AWS to deploy our
 application and use Git/Github for version control and project management.
 
-Video Presentation:
+## Video Presentation:
 
 [Link for Video](https://youtu.be/_9-dAuh1a-c)
