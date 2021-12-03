@@ -55,3 +55,7 @@ operating system. We will be using PostgreSQL for our database as per the assign
 requirements. We will then use Node.js and Express frameworks to create the back-end of the
 application and connect it to the database. Furthermore, we will be using AWS to deploy our
 application and use Git/Github for version control and project management.
+
+Video Presentation:
+
+[Link for Video](https://youtu.be/_9-dAuh1a-c)
