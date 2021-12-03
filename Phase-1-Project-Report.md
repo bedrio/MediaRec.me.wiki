@@ -1,4 +1,4 @@
-# Detailed Application Requirements
+# Detailed Application Requirements:
 Mediarec is an application designed to recommend any type of media (anime, music, movies,
 books, etc) to friends. This recommendation system will be used with a database where the users will
 be able to properly maintain a realistic watch list without the fear of creating an endless void of lists.
@@ -43,7 +43,7 @@ change in the future.
 friends network. They can also send and receive recommendations from these
 friends.
 
-## ER Diagram
+## ER Diagram:
 
 ![image-ER1](https://user-images.githubusercontent.com/43308680/144555443-1b890739-c021-41fc-b55e-70cc5ba32003.png)
 
