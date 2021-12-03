@@ -18,6 +18,9 @@ As per instructions a user manual has been created for the instructor and grader
 
 
 ## Introduction
+Mediarec is an application designed to recommend any type of media (anime, music, movies, books, etc) to friends. This recommendation system will be used with a database where the users will be able to properly maintain a realistic watch list without the fear of creating an endless void of lists.
+
+To start sharing your favorite shows sign up with your email or link your google account.
 
 ## Installing Dependencies
 ### [Node.js](https://nodejs.org/en/)
